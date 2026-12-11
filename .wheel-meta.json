@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1182,
+  "structure": "umbrella",
+  "slug": "electricianredcliffe-157",
+  "project": "residential-electrician-redcliffe-materials-compared-d87961c637",
+  "parent_t1_ref": "electricianredcliffe-008",
+  "node_role": "buffer",
+  "money_target": "electricianredcliffe.au",
+  "primary_kw": "residential electrician redcliffe materials compared",
+  "intended_url": "https://aumedia.neocities.org/residential-electrician-redcliffe-materials-compared-d87961c637/",
+  "tier": "T2",
+  "writeback_nonce": "ff241618e6cded84",
+  "links": [
+    {
+      "target_url": "https://residential-electrician-redcliffe-electricianredcliffe-0-add199.gitlab.io/",
+      "anchor": "Residential Electrician Redcliffe: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
